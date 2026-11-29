@@ -422,11 +422,11 @@ You can find my writings and interactive code demos across these platforms:
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   7 hrs 43 mins         ██████████▓░░░░░░░░░░░░░░   43.30 %
-HTML         3 hrs 42 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.76 %
-Markdown     2 hrs 17 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.84 %
-Bash         1 hr 31 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 %
-JavaScript   46 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 %
+TypeScript   14 hrs 28 mins        █████████████████░░░░░░░░   68.23 %
+HTML         3 hrs 8 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.81 %
+Markdown     1 hr 6 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.25 %
+Bash         1 hr 6 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.20 %
+JavaScript   22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
 ```
 
 <!--END_SECTION:waka-->
