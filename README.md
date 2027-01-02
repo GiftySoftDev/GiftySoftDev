@@ -422,9 +422,7 @@ You can find my writings and interactive code demos across these platforms:
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   22 mins               ███████████▓░░░░░░░░░░░░░   46.90 %
-Bash         15 mins               ████████░░░░░░░░░░░░░░░░░   32.04 %
-Python       9 mins                █████▒░░░░░░░░░░░░░░░░░░░   21.07 %
+Bash   5 mins                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
